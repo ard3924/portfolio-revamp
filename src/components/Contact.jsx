@@ -75,7 +75,8 @@ export const Contact = memo(() => {
               <div className="mt-10 flex flex-wrap items-center gap-4">
                 <a
                   href={`mailto:${personalInfo.email}`}
-                  className="group inline-flex items-center gap-2 border border-[var(--accent)] bg-[var(--accent)] px-7 py-4 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent-foreground)] transition-colors hover:bg-transparent hover:text-[var(--foreground)]"
+                  style={{ color: '#000000' }}
+                  className="group inline-flex items-center gap-2 border border-[var(--accent)] bg-[var(--accent)] px-7 py-4 text-xs font-semibold uppercase tracking-[0.16em] transition-colors hover:bg-transparent hover:text-[var(--foreground)]"
                 >
                   <span>Send Email</span>
                   <ArrowUpRight size={16} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

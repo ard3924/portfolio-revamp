@@ -19,7 +19,7 @@
   --subtle: #66685f;
   --border: #34352f;
   --accent: #c8f169;
-  --accent-foreground: #171910;
+  --accent-foreground: #000000;
 
   --page-width: 1320px;
   --page-gutter: clamp(22px, 5vw, 80px);
@@ -42,7 +42,7 @@
   --subtle: #898b81;
   --border: #d8d8cf;
   --accent: #526c22;
-  --accent-foreground: #ffffff;
+  --accent-foreground: #000000;
 }
 
 * {

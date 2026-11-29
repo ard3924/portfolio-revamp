@@ -92,7 +92,8 @@ export const Hero = memo(() => {
               <div className="mt-9 flex flex-wrap items-center gap-4">
                 <a
                   href="#projects"
-                  className="group inline-flex items-center gap-2 border border-[var(--accent)] bg-[var(--accent)] px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent-foreground)] transition-colors hover:bg-transparent hover:text-[var(--foreground)]"
+                  style={{ color: '#000000' }}
+                  className="group inline-flex items-center gap-2 border border-[var(--accent)] bg-[var(--accent)] px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] transition-colors hover:bg-transparent hover:text-[var(--foreground)]"
                 >
                   View Projects
                   <ArrowUpRight size={15} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
