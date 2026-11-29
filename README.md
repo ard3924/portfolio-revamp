@@ -4,6 +4,8 @@ A responsive single-page portfolio for Aravind R, Associate Software Engineer at
 
 **Repository:** [github.com/ard3924/portfolio-revamp](https://github.com/ard3924/portfolio-revamp)
 
+**Live site:** [portfolio-revamp-mu.vercel.app](https://portfolio-revamp-mu.vercel.app/)
+
 ## Overview
 
 - Professional profile and resume download
@@ -161,12 +163,7 @@ The default mode is dark. If storage is unavailable, the app continues with the 
 ## SEO and Crawling
 
 `index.html` includes title, description, Open Graph, Twitter Card, and JSON-LD Person metadata.
-
-No production URL is configured in the repository yet. After deployment, add the deployed domain to:
-
-- canonical and social URL metadata in `index.html`
-- the sitemap URL in `robots.txt`
-- the URL and `lastmod` value in `sitemap.xml`
+The deployed portfolio URL is `https://portfolio-revamp-mu.vercel.app/`. This URL is configured in the canonical, social, JSON-LD, robots, and sitemap metadata.
 
 ## Contact
 
