@@ -62,7 +62,7 @@ Project source and live-demo URLs are maintained in `src/data/portfolioData.js`.
 ```text
 .
 ├── public/
-│   ├── Aravind_R_Resume.pdf
+│   ├── autoCV (8).pdf
 │   ├── IMG_0809 (1).jpg
 │   └── other public assets
 ├── src/

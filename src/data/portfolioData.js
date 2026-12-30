@@ -38,6 +38,7 @@ import foodDeli2 from '../assets/Food Deli2.png';
 import foodDeli3 from '../assets/Food Deli3.png';
 
 // Certification and organization logos
+import azureAIFundamentalsLogo from '../assets/AI-901 (1).png';
 import azurefundamentalsLogo from '../assets/az900bgremoved.png';
 import ictAcademyLogo from '../assets/ICT_Academy_Kerala.webp.png';
 import dockerLogo from '../assets/docker-logo.png';
@@ -98,7 +99,7 @@ export const personalInfo = {
   email: 'aravindr3924@gmail.com',
   github: 'https://github.com/ard3924',
   linkedin: 'https://linkedin.com/in/-aravind-r',
-  resumeUrl: '/Aravind_R_Resume.pdf',
+  resumeUrl: '/autoCV (8).pdf',
 };
 
 export const heroStats = [
@@ -468,6 +469,15 @@ export const education = [
 export const certifications = [
   {
     number: '01',
+    name: 'Microsoft Certified: Azure AI Fundamentals',
+    issuer: 'Microsoft',
+    year: '2026',
+    description: 'Foundational knowledge of artificial intelligence concepts and Azure AI services',
+    logo: azureAIFundamentalsLogo,
+    link: 'https://learn.microsoft.com/api/credentials/share/en-us/AravindR-3589/71B87F20F549ECA6?sharingId=C87489870AF11C9E',
+  },
+  {
+    number: '02',
     name: 'Microsoft Azure Fundamentals (AZ-900)',
     issuer: 'Microsoft',
     year: '2026',
@@ -476,7 +486,7 @@ export const certifications = [
     link: 'https://learn.microsoft.com/api/credentials/share/en-us/AravindR-3589/4968CD6C9482D2B2?sharingId=C87489870AF11C9E',
   },
   {
-    number: '02',
+    number: '03',
     name: 'Certified Specialist in Full Stack Development (MERN)',
     issuer: 'ICT Academy of Kerala',
     year: '2025',
@@ -485,7 +495,7 @@ export const certifications = [
     link: 'https://drive.google.com/file/d/1hr2cpLptC2Q2hEQMrx8AQls5iGQaIqqy/view?usp=drive_link',
   },
   {
-    number: '03',
+    number: '04',
     name: 'Docker Foundations Professional Certificate',
     issuer: 'Docker Inc. & LinkedIn Learning',
     year: '2025',
@@ -494,7 +504,7 @@ export const certifications = [
     link: 'https://www.linkedin.com/learning/certificates/24f289a97f4c4eff898934f9e5a88c47c6fc6c8cd135e04c266e0c5f78d9d582?trk=share_certificate',
   },
   {
-    number: '04',
+    number: '05',
     name: 'Career Essentials in Generative AI',
     issuer: 'Microsoft & LinkedIn',
     year: '2025',
@@ -503,7 +513,7 @@ export const certifications = [
     link: 'https://www.linkedin.com/learning/certificates/abeef268d93d43214b2e097f8446ff6ebdd553006fd9b3c24a9b796d22f3f97d',
   },
   {
-    number: '05',
+    number: '06',
     name: 'React Essential Training',
     issuer: 'LinkedIn Learning',
     year: '2025',
@@ -512,7 +522,7 @@ export const certifications = [
     link: 'https://www.linkedin.com/learning/certificates/b42c273722cd6facf79b895bab4aefd085e82f0c0e1874a6dcb36388a866b8ef',
   },
   {
-    number: '06',
+    number: '07',
     name: 'React: Creating and Hosting a Full-Stack Site',
     issuer: 'LinkedIn Learning',
     year: '2025',
@@ -521,7 +531,7 @@ export const certifications = [
     link: 'https://www.linkedin.com/learning/certificates/7d79af4723688cb485242933ec61d9c673a43185211bdc9089138a417a4b9a78',
   },
   {
-    number: '07',
+    number: '08',
     name: 'Node.js Certification',
     issuer: 'Unstop',
     year: '2025',
@@ -530,7 +540,7 @@ export const certifications = [
     link: 'https://unstop.com/certificate-preview/13835c57-1d7f-43d5-a5a2-04e490818681',
   },
   {
-    number: '08',
+    number: '09',
     name: 'Agile Project Management',
     issuer: 'LinkedIn Learning',
     year: '2025',
@@ -539,7 +549,7 @@ export const certifications = [
     link: 'https://www.linkedin.com/learning/certificates/ce89d188cba6ccdcf27abb00294247ad65d783b3d5f76f950ac23066b3be959a?trk=share_certificate',
   },
   {
-    number: '09',
+    number: '10',
     name: 'Google Developers Group Learning Badge',
     issuer: 'Google Developers Group',
     year: '2025',
@@ -548,7 +558,7 @@ export const certifications = [
     link: 'https://developers.google.com/profile/badges/recognitions/learnings/',
   },
   {
-    number: '10',
+    number: '11',
     name: 'Gen AI: Navigate the Landscape',
     issuer: 'Google Cloud Skills Boost',
     year: '2025',
