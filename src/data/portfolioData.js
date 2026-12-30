@@ -471,7 +471,7 @@ export const certifications = [
     description: 'Foundational knowledge of artificial intelligence concepts and Azure AI services',
     logo: azureAIFundamentalsLogo,
     link: 'https://learn.microsoft.com/api/credentials/share/en-us/AravindR-3589/71B87F20F549ECA6?sharingId=C87489870AF11C9E',
-  }
+  },
   {
     number: '02',
     name: 'Microsoft Azure Fundamentals (AZ-900)',
