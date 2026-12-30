@@ -83,8 +83,6 @@ import datadogIcon from '../assets/datadog.svg';
 import serviceNowIcon from '../assets/snow2.png';
 import muleSoftIcon from '../assets/mulesoftlogo.png';
 import guidewireIcon from '../assets/guidewire.png';
-import rallyIcon from '../assets/rally.webp';
-import azureMonitoringIcon from '../assets/azure_monitor_-removebg-preview.png';
 
 import geminilogo from '../assets/gemini-removebg-preview.png';
 import cursorlogo from '../assets/cursorlogo-removebg-preview.png';
@@ -198,9 +196,7 @@ export const skillGroups = [
       { name: 'MuleSoft Anypoint Platform', icon: muleSoftIcon },
       { name: 'Datadog', icon: datadogIcon },
       { name: 'ServiceNow', icon: serviceNowIcon },
-      { name: 'Azure Monitor', icon: azureMonitoringIcon },
       { name: 'Guidewire', icon: guidewireIcon },
-      { name: 'Rally', icon: rallyIcon },
     ],
   },
   {
@@ -475,7 +471,7 @@ export const certifications = [
     description: 'Foundational knowledge of artificial intelligence concepts and Azure AI services',
     logo: azureAIFundamentalsLogo,
     link: 'https://learn.microsoft.com/api/credentials/share/en-us/AravindR-3589/71B87F20F549ECA6?sharingId=C87489870AF11C9E',
-  },
+  }
   {
     number: '02',
     name: 'Microsoft Azure Fundamentals (AZ-900)',

@@ -78,17 +78,20 @@ export const Projects = memo(() => {
         <motion.div layout className="grid gap-6 md:grid-cols-2">
           <AnimatePresence mode="popLayout">
             {filteredProjects.map(project => (
-              <motion.button
+              <motion.article
                 key={project.title}
-                type="button"
                 layout
                 initial={{ opacity: 0, y: 14 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -10 }}
                 transition={{ duration: 0.2 }}
-                onClick={() => setSelectedProject(project)}
                 className="group flex flex-col justify-between overflow-hidden border border-[var(--border)] bg-[var(--surface)] text-left transition-colors duration-200 hover:border-[var(--accent)] hover:bg-[var(--surface-raised)]"
               >
+                <button
+                  type="button"
+                  onClick={() => setSelectedProject(project)}
+                  className="flex flex-1 flex-col text-left"
+                >
                 {/* Screenshot */}
                 <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-[var(--border)] bg-[var(--background)]">
                   <img
@@ -154,7 +157,19 @@ export const Projects = memo(() => {
                     )}
                   </div>
                 </div>
-              </motion.button>
+                </button>
+                {project.demo && (
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mx-6 mb-6 inline-flex w-fit items-center gap-2 border-b-2 border-[var(--accent)] pb-2 text-xs font-semibold uppercase tracking-[0.14em] text-[var(--accent)] transition-colors hover:text-[var(--foreground)] sm:mx-8"
+                  >
+                    Live Demo
+                    <ExternalLink size={13} />
+                  </a>
+                )}
+              </motion.article>
             ))}
           </AnimatePresence>
         </motion.div>
